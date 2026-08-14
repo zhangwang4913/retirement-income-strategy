@@ -1,0 +1,1081 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Retirement Income Strategy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#faf9f6;color:#14161a;font-family:'Instrument Sans',system-ui,sans-serif;-webkit-font-smoothing:antialiased;}
+p{text-wrap:pretty;margin:0;}
+a{color:#0f6e52;text-decoration:none;border-bottom:1px solid rgba(15,110,82,.35);}
+a:hover{color:#14161a;border-bottom-color:rgba(20,22,26,.45);}
+table{border-collapse:collapse;width:100%;}
+[hidden]{display:none !important;}
+</style>
+</head>
+<body>
+<div id="app">
+<div style="background:#faf9f6;">
+
+  <div style="background:#14161a;color:#faf9f6;padding:44px 40px 40px;">
+    <div style="max-width:1160px;margin:0 auto;display:flex;justify-content:space-between;align-items:flex-end;gap:32px;flex-wrap:wrap;">
+      <div>
+        <div style="font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:#7fd1b4;margin-bottom:18px;">Two-track investment plan</div>
+        <h1 style="font-family:'Instrument Serif',Georgia,serif;font-size:60px;line-height:1.03;letter-spacing:-.02em;font-weight:400;margin:0;text-wrap:balance;max-width:15ch;">Retirement Income Strategy</h1>
+      </div>
+      <div style="display:grid;grid-template-columns:1fr auto;gap:6px 28px;font-size:12.5px;line-height:1.7;min-width:280px;">
+        <div style="color:rgba(250,249,246,.55);">Prepared for</div><div style="text-align:right;white-space:nowrap;">Subra &amp; family</div>
+        <div style="color:rgba(250,249,246,.55);">Date</div><div style="text-align:right;white-space:nowrap;">11 August 2026</div>
+        <div style="color:rgba(250,249,246,.55);">Status</div><div style="text-align:right;white-space:nowrap;">For discussion</div>
+      </div>
+    </div>
+  </div>
+
+  <div style="position:sticky;top:0;z-index:5;background:#faf9f6;border-bottom:1px solid rgba(20,22,26,.1);padding:16px 40px;">
+    <div style="max-width:1160px;margin:0 auto;display:flex;justify-content:center;">
+      <div style="display:flex;gap:0;background:#f2f1ed;border-radius:999px;padding:4px;">
+        <button type="button" data-on="goStaggered" data-style="pill1">Scenario 1 · Staggered</button>
+        <button type="button" data-on="goBoth5" data-style="pill2">Scenario 2 · Both 5-Yr</button>
+        <button type="button" data-on="goCompare" data-style="pill3">Comparison</button>
+      </div>
+    </div>
+  </div>
+
+  <div data-view="staggered">
+
+    <div style="background:#ffffff;border-bottom:1px solid rgba(20,22,26,.1);padding:64px 40px;">
+      <div style="max-width:1160px;margin:0 auto;">
+        <div style="font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:#0f6e52;margin-bottom:22px;">Scenario 1 — the staggered plan</div>
+        <p style="font-family:'Instrument Sans',sans-serif;font-size:17px;line-height:1.62;color:#5a6068;max-width:74ch;">You are turning 62 and your wife is assumed to be 55. Both portions of the plan run on the same ten-year investment horizon, but they are funded differently. Your wife contributes steadily across all ten years. You front-load your contributions into the first five, then stop adding new money and let that capital stay invested for the remainder. Both are funded from the same household cash flow, inside your self-imposed cap of $5,000 a month.</p>
+      </div>
+    </div>
+
+    <div style="background:#faf9f6;border-bottom:1px solid rgba(20,22,26,.1);padding:64px 40px;">
+      <div style="max-width:1160px;margin:0 auto;">
+        <div style="font-size:11px;font-weight:600;letter-spacing:.11em;text-transform:uppercase;color:#9aa0a6;margin-bottom:18px;">Projected passive income at age 65</div>
+        <div style="display:flex;align-items:flex-end;gap:40px;flex-wrap:wrap;border-bottom:1px solid rgba(20,22,26,.1);padding-bottom:34px;margin-bottom:0;">
+          <div style="font-family:'Instrument Serif',Georgia,serif;font-size:60px;line-height:1.03;letter-spacing:-.02em;color:#0f6e52;">$60,172 <span style="font-size:26px;color:#5a6068;letter-spacing:0;">/ year</span></div>
+          <div style="display:grid;grid-template-columns:1fr auto;gap:8px 28px;font-size:14.5px;line-height:1.65;min-width:340px;flex:1;max-width:460px;">
+            <div style="color:#5a6068;">Rising to, by age 68</div><div style="text-align:right;white-space:nowrap;font-weight:500;">$76,815 / yr</div>
+            <div style="color:#5a6068;">Target range</div><div style="text-align:right;white-space:nowrap;font-weight:500;">$72,000 – $84,000</div>
+            <div style="color:#5a6068;">Steps up from age 71</div><div style="text-align:right;white-space:nowrap;font-weight:500;">$86,141 / yr</div>
+          </div>
+        </div>
+
+        <div style="display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid rgba(20,22,26,.1);margin-top:-1px;">
+          <div style="padding:26px 24px 0 0;">
+            <div style="font-size:11px;font-weight:600;letter-spacing:.11em;text-transform:uppercase;color:#9aa0a6;margin-bottom:12px;">Combined annual investment</div>
+            <div style="font-family:'Instrument Serif',Georgia,serif;font-size:31px;line-height:1.12;">$55,200</div>
+            <div style="font-size:12.5px;line-height:1.7;color:#5a6068;margin-top:6px;">Years 1–5 · under the $60,000 cap</div>
+          </div>
+          <div style="padding:26px 24px 0;border-left:1px solid rgba(20,22,26,.1);">
+            <div style="font-size:11px;font-weight:600;letter-spacing:.11em;text-transform:uppercase;color:#9aa0a6;margin-bottom:12px;">Your track</div>
+            <div style="font-family:'Instrument Serif',Georgia,serif;font-size:31px;line-height:1.12;">$43,200</div>
+            <div style="font-size:12.5px;line-height:1.7;color:#5a6068;margin-top:6px;">Per year · funded years 1–5 of 10</div>
+          </div>
+          <div style="padding:26px 24px 0;border-left:1px solid rgba(20,22,26,.1);">
+            <div style="font-size:11px;font-weight:600;letter-spacing:.11em;text-transform:uppercase;color:#9aa0a6;margin-bottom:12px;">Your wife's track</div>
+            <div style="font-family:'Instrument Serif',Georgia,serif;font-size:31px;line-height:1.12;">$12,000</div>
+            <div style="font-size:12.5px;line-height:1.7;color:#5a6068;margin-top:6px;">Per year · funded all ten years</div>
+          </div>
+          <div style="padding:26px 0 0 24px;border-left:1px solid rgba(20,22,26,.1);">
+            <div style="font-size:11px;font-weight:600;letter-spacing:.11em;text-transform:uppercase;color:#9aa0a6;margin-bottom:12px;">Total capital deployed</div>
+            <div style="font-family:'Instrument Serif',Georgia,serif;font-size:31px;line-height:1.12;">$336,000</div>
+            <div style="font-size:12.5px;line-height:1.7;color:#5a6068;margin-top:6px;">$216,000 you · $120,000 your wife</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div style="background:#ffffff;border-bottom:1px solid rgba(20,22,26,.1);padding:64px 40px;">
+      <div style="max-width:1160px;margin:0 auto;">
+        <div style="font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:#0f6e52;margin-bottom:18px;">The two tracks</div>
+        <h2 style="font-family:'Instrument Serif',Georgia,serif;font-size:34px;line-height:1.15;letter-spacing:-.01em;font-weight:400;margin:0 0 34px;text-wrap:balance;max-width:26ch;">One horizon, funded two ways</h2>
+
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:0;border-top:1px solid rgba(20,22,26,.1);margin-bottom:40px;">
+          <div style="padding:18px 24px 18px 0;">
+            <div style="font-size:11px;font-weight:600;letter-spacing:.11em;text-transform:uppercase;color:#0f6e52;margin-bottom:6px;">Years 1–5</div>
+            <div style="font-size:14.5px;line-height:1.65;color:#5a6068;">Both funding · $55,200 a year combined</div>
+          </div>
+          <div style="padding:18px 0 18px 24px;border-left:1px solid rgba(20,22,26,.1);">
+            <div style="font-size:11px;font-weight:600;letter-spacing:.11em;text-transform:uppercase;color:#9aa0a6;margin-bottom:6px;">Years 6–10</div>
+            <div style="font-size:14.5px;line-height:1.65;color:#5a6068;">Your wife funding · your capital compounds untouched</div>
+          </div>
+        </div>
+
+        <div style="border-left:2px solid #0f6e52;background:#f6f5f2;padding:16px 20px;margin-bottom:34px;">
+          <div style="font-size:11px;font-weight:600;letter-spacing:.11em;text-transform:uppercase;color:#0f6e52;margin-bottom:6px;">Funding rhythm</div>
+          <div style="font-size:14.5px;line-height:1.65;color:#5a6068;">The recommendation is to fund <strong style="color:#14161a;font-weight:600;">year one as a single lump sum</strong>, then switch to <strong style="color:#14161a;font-weight:600;">monthly dollar-cost averaging from year two onwards</strong>. The lump sum puts the first year's capital to work immediately and secures the welcome bonus on it in full; monthly contributions thereafter average the entry price across the remaining horizon.</div>
+          <div style="font-size:12.5px;line-height:1.6;color:#9aa0a6;margin-top:10px;">Great Eastern's welcome bonus is 30% on the 5 + 5 year plan and 40% on the 10 year plan. Dollar figures below assume the bonus is calculated on the year-one premium — to be confirmed against the policy illustration.</div>
+        </div>
+
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:40px;">
+          <div style="border-top:2px solid #14161a;padding-top:22px;display:flex;flex-direction:column;">
+            <div style="font-size:11px;font-weight:600;letter-spacing:.11em;text-transform:uppercase;color:#9aa0a6;margin-bottom:14px;">Track one — front-loaded · 5 + 5 year plan</div>
+            <h3 style="font-family:'Instrument Serif',Georgia,serif;font-size:25px;line-height:1.18;font-weight:400;margin:0 0 6px;">You, age 62</h3>
+            <div style="font-size:12.5px;line-height:1.7;color:#9aa0a6;margin-bottom:16px;">Funded years 1–5 · invested for the full ten</div>
+            <p style="font-size:14.5px;line-height:1.65;color:#5a6068;">Your money stays invested across the same ten-year horizon as your wife's, but you only top it up for the first five years. After that no further contributions are required; the $216,000 already committed stays invested through the back half of the horizon. This front-loads the cash commitment into the years you can most afford it, and lightens the monthly outlay later.</p>
+            <div style="background:#f2f1ed;border-radius:5px;padding:16px 18px;margin-top:20px;flex:1;display:grid;grid-template-columns:repeat(3,1fr);gap:16px 16px;align-content:center;">
+              <div>
+                <div style="font-size:11px;font-weight:600;letter-spacing:.11em;text-transform:uppercase;color:#9aa0a6;margin-bottom:8px;">Period</div>
+                <div style="font-family:'Instrument Serif',Georgia,serif;font-size:24px;line-height:1.12;">Years 1–5</div>
+              </div>
+              <div>
+                <div style="font-size:11px;font-weight:600;letter-spacing:.11em;text-transform:uppercase;color:#9aa0a6;margin-bottom:8px;">Monthly</div>
+                <div style="font-family:'Instrument Serif',Georgia,serif;font-size:31px;line-height:1.12;">$3,600</div>
+              </div>
+              <div>
+                <div style="font-size:11px;font-weight:600;letter-spacing:.11em;text-transform:uppercase;color:#9aa0a6;margin-bottom:8px;">Yearly</div>
+                <div style="font-family:'Instrument Serif',Georgia,serif;font-size:31px;line-height:1.12;">$43,200</div>
+              </div>
+              <div style="grid-column:1 / -1;border-top:1px solid rgba(20,22,26,.12);padding-top:14px;display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;">
+                <div style="font-size:11px;font-weight:600;letter-spacing:.11em;text-transform:uppercase;color:#0f6e52;">Great Eastern welcome bonus · 30%</div>
+                <div style="font-family:'Instrument Serif',Georgia,serif;font-size:28px;line-height:1.12;color:#0f6e52;">$12,960</div>
+                <div style="font-size:12.5px;line-height:1.5;color:#9aa0a6;">assumed on the year-one premium of $43,200</div>
+              </div>
+            </div>
+          </div>
+          <div style="border-top:2px solid #14161a;padding-top:22px;display:flex;flex-direction:column;">
+            <div style="font-size:11px;font-weight:600;letter-spacing:.11em;text-transform:uppercase;color:#9aa0a6;margin-bottom:14px;">Track two — steady · 10 year plan</div>
+            <h3 style="font-family:'Instrument Serif',Georgia,serif;font-size:25px;line-height:1.18;font-weight:400;margin:0 0 6px;">Your wife, age 55</h3>
+            <div style="font-size:12.5px;line-height:1.7;color:#9aa0a6;margin-bottom:16px;">Funded and invested across all ten years</div>
+            <p style="font-size:14.5px;line-height:1.65;color:#5a6068;">With a full decade before her own age-65 milestone, her portion contributes steadily throughout the horizon rather than front-loading. That extra time in the market, combined with continuous funding, is the household's real asset here: it captures more compounding and lets the portfolio ride out short-term volatility.</p>
+            <div style="background:#f2f1ed;border-radius:5px;padding:16px 18px;margin-top:20px;flex:1;display:grid;grid-template-columns:repeat(3,1fr);gap:16px 16px;align-content:center;">
+              <div>
+                <div style="font-size:11px;font-weight:600;letter-spacing:.11em;text-transform:uppercase;color:#9aa0a6;margin-bottom:8px;">Period</div>
+                <div style="font-family:'Instrument Serif',Georgia,serif;font-size:24px;line-height:1.12;">Years 1–10</div>
+              </div>
+              <div>
+                <div style="font-size:11px;font-weight:600;letter-spacing:.11em;text-transform:uppercase;color:#9aa0a6;margin-bottom:8px;">Monthly</div>
+                <div style="font-family:'Instrument Serif',Georgia,serif;font-size:31px;line-height:1.12;">$1,000</div>
+              </div>
+              <div>
+                <div style="font-size:11px;font-weight:600;letter-spacing:.11em;text-transform:uppercase;color:#9aa0a6;margin-bottom:8px;">Yearly</div>
+                <div style="font-family:'Instrument Serif',Georgia,serif;font-size:31px;line-height:1.12;">$12,000</div>
+              </div>
+              <div style="grid-column:1 / -1;border-top:1px solid rgba(20,22,26,.12);padding-top:14px;display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;">
+                <div style="font-size:11px;font-weight:600;letter-spacing:.11em;text-transform:uppercase;color:#0f6e52;">Great Eastern welcome bonus · 40%</div>
+                <div style="font-family:'Instrument Serif',Georgia,serif;font-size:28px;line-height:1.12;color:#0f6e52;">$4,800</div>
+                <div style="font-size:12.5px;line-height:1.5;color:#9aa0a6;">assumed on the year-one premium of $12,000</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div style="background:#f6f5f2;border-bottom:1px solid rgba(20,22,26,.1);padding:64px 40px;">
+      <div style="max-width:1160px;margin:0 auto;">
+        <div style="font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:#0f6e52;margin-bottom:18px;">The case for the full horizon</div>
+        <h2 style="font-family:'Instrument Serif',Georgia,serif;font-size:34px;line-height:1.15;letter-spacing:-.01em;font-weight:400;margin:0 0 38px;text-wrap:balance;max-width:24ch;">Why I encourage using all ten years</h2>
+        <div style="display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid rgba(20,22,26,.12);">
+          <div style="padding:26px 28px 0 0;">
+            <div style="font-family:'Instrument Serif',Georgia,serif;font-size:25px;line-height:1.18;margin-bottom:12px;">Averaging over a longer period</div>
+            <p style="font-size:14.5px;line-height:1.65;color:#5a6068;">Spreading your wife's contributions across ten years rather than compressing them into five means each contribution buys in at a different point in the market. That smooths the impact of any single year instead of concentrating the risk into one short window.</p>
+          </div>
+          <div style="padding:26px 28px 0;border-left:1px solid rgba(20,22,26,.1);">
+            <div style="font-family:'Instrument Serif',Georgia,serif;font-size:25px;line-height:1.18;margin-bottom:12px;">Savings put to work</div>
+            <p style="font-size:14.5px;line-height:1.65;color:#5a6068;">Cash sitting idle earns close to nothing in this plan. Keeping her track funded for the full horizon puts more of a growing cash flow into an income-producing asset for longer, rather than letting it sit uninvested once contributions stop early.</p>
+          </div>
+          <div style="padding:26px 0 0 28px;border-left:1px solid rgba(20,22,26,.1);">
+            <div style="font-family:'Instrument Serif',Georgia,serif;font-size:25px;line-height:1.18;margin-bottom:12px;">Headroom against inflation</div>
+            <p style="font-size:14.5px;line-height:1.65;color:#5a6068;">Funding the full ten years builds toward an income stream that steps up to $86,141 a year from age 71 rather than plateauing early. That higher payout gives more room against inflation, assumed here at 3% a year, eroding purchasing power later in retirement.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div style="background:#ffffff;border-bottom:1px solid rgba(20,22,26,.1);padding:64px 40px;">
+      <div style="max-width:1160px;margin:0 auto;">
+        <div style="font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:#0f6e52;margin-bottom:18px;">Contribution schedule</div>
+        <h2 style="font-family:'Instrument Serif',Georgia,serif;font-size:34px;line-height:1.15;letter-spacing:-.01em;font-weight:400;margin:0 0 30px;">Years one to ten</h2>
+        <table style="font-variant-numeric:tabular-nums;">
+          <thead>
+            <tr>
+              <th style="text-align:left;font-size:11px;font-weight:600;letter-spacing:.11em;text-transform:uppercase;color:#9aa0a6;padding:0 0 12px;border-bottom:1px solid rgba(20,22,26,.12);">Year</th>
+              <th style="text-align:right;font-size:11px;font-weight:600;letter-spacing:.11em;text-transform:uppercase;color:#9aa0a6;padding:0 0 12px 16px;border-bottom:1px solid rgba(20,22,26,.12);white-space:nowrap;">Your age</th>
+              <th style="text-align:right;font-size:11px;font-weight:600;letter-spacing:.11em;text-transform:uppercase;color:#9aa0a6;padding:0 0 12px 16px;border-bottom:1px solid rgba(20,22,26,.12);white-space:nowrap;">Her age</th>
+              <th style="text-align:right;font-size:11px;font-weight:600;letter-spacing:.11em;text-transform:uppercase;color:#9aa0a6;padding:0 0 12px 16px;border-bottom:1px solid rgba(20,22,26,.12);white-space:nowrap;">You invest</th>
+              <th style="text-align:right;font-size:11px;font-weight:600;letter-spacing:.11em;text-transform:uppercase;color:#9aa0a6;padding:0 0 12px 16px;border-bottom:1px solid rgba(20,22,26,.12);white-space:nowrap;">She invests</th>
+              <th style="text-align:right;font-size:11px;font-weight:600;letter-spacing:.11em;text-transform:uppercase;color:#9aa0a6;padding:0 0 12px 16px;border-bottom:1px solid rgba(20,22,26,.12);white-space:nowrap;">Combined</th>
+              <th style="text-align:left;font-size:11px;font-weight:600;letter-spacing:.11em;text-transform:uppercase;color:#9aa0a6;padding:0 0 12px 28px;border-bottom:1px solid rgba(20,22,26,.12);">Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <template data-for="schedule" data-as="row">
+              <tr>
+                <td style="text-align:left;font-size:14.5px;padding:12px 0;border-bottom:1px solid rgba(20,22,26,.1);color:#14161a;">{{ row.year }}</td>
+                <td style="text-align:right;font-size:14.5px;padding:12px 0 12px 16px;border-bottom:1px solid rgba(20,22,26,.1);color:#5a6068;">{{ row.you }}</td>
+                <td style="text-align:right;font-size:14.5px;padding:12px 0 12px 16px;border-bottom:1px solid rgba(20,22,26,.1);color:#5a6068;">{{ row.her }}</td>
+                <td style="text-align:right;font-size:14.5px;padding:12px 0 12px 16px;border-bottom:1px solid rgba(20,22,26,.1);white-space:nowrap;">{{ row.yourAmt }}</td>
+                <td style="text-align:right;font-size:14.5px;padding:12px 0 12px 16px;border-bottom:1px solid rgba(20,22,26,.1);white-space:nowrap;">{{ row.herAmt }}</td>
+                <td style="text-align:right;font-size:14.5px;padding:12px 0 12px 16px;border-bottom:1px solid rgba(20,22,26,.1);white-space:nowrap;font-weight:500;">{{ row.total }}</td>
+                <td style="text-align:left;font-size:12.5px;padding:12px 0 12px 28px;border-bottom:1px solid rgba(20,22,26,.1);color:#5a6068;">{{ row.status }}</td>
+              </tr>
+            </template>
+          </tbody>
+        </table>
+        <p style="font-size:12.5px;line-height:1.7;color:#9aa0a6;margin-top:16px;">Ages are the household model's reference ages; your wife is shown seven years younger, consistent with the 62 / 55 starting point.</p>
+      </div>
+    </div>
+
+    <div style="background:#faf9f6;border-bottom:1px solid rgba(20,22,26,.1);padding:64px 40px;">
+      <div style="max-width:1160px;margin:0 auto;">
+        <div style="font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:#0f6e52;margin-bottom:18px;">Contributions</div>
+        <h2 style="font-family:'Instrument Serif',Georgia,serif;font-size:34px;line-height:1.15;letter-spacing:-.01em;font-weight:400;margin:0 0 8px;">Annual capital committed, age 62 to 71</h2>
+        <p style="font-size:12.5px;line-height:1.7;color:#5a6068;margin-bottom:34px;max-width:70ch;">Your contributions end after year five; your wife's continue to year ten. Nothing further is committed after age 71.</p>
+
+        <div style="position:relative;height:280px;">
+          <svg viewBox="0 0 1000 260" preserveAspectRatio="none" style="width:100%;height:100%;display:block;">
+            <line x1="0" y1="20" x2="1000" y2="20" stroke="rgba(20,22,26,.09)" stroke-width="1"></line>
+            <line x1="0" y1="90" x2="1000" y2="90" stroke="rgba(20,22,26,.09)" stroke-width="1"></line>
+            <line x1="0" y1="160" x2="1000" y2="160" stroke="rgba(20,22,26,.09)" stroke-width="1"></line>
+            <rect x="21" y="36.8" width="58" height="193.2" fill="#0f6e52" opacity=".82"></rect>
+            <rect x="121" y="36.8" width="58" height="193.2" fill="#0f6e52" opacity=".82"></rect>
+            <rect x="221" y="36.8" width="58" height="193.2" fill="#0f6e52" opacity=".82"></rect>
+            <rect x="321" y="36.8" width="58" height="193.2" fill="#0f6e52" opacity=".82"></rect>
+            <rect x="421" y="36.8" width="58" height="193.2" fill="#0f6e52" opacity=".82"></rect>
+            <rect x="521" y="188" width="58" height="42" fill="#0f6e52" opacity=".45"></rect>
+            <rect x="621" y="188" width="58" height="42" fill="#0f6e52" opacity=".45"></rect>
+            <rect x="721" y="188" width="58" height="42" fill="#0f6e52" opacity=".45"></rect>
+            <rect x="821" y="188" width="58" height="42" fill="#0f6e52" opacity=".45"></rect>
+            <rect x="921" y="188" width="58" height="42" fill="#0f6e52" opacity=".45"></rect>
+            <line x1="0" y1="230" x2="1000" y2="230" stroke="#14161a" stroke-width="1.5"></line>
+          </svg>
+          <div style="position:absolute;left:5%;bottom:86%;transform:translateX(-50%);font-size:12.5px;color:#0f6e52;white-space:nowrap;">$55,200</div>
+          <div style="position:absolute;left:45%;bottom:86%;transform:translateX(-50%);font-size:12.5px;color:#0f6e52;white-space:nowrap;">$55,200</div>
+          <div style="position:absolute;left:55%;bottom:28.5%;transform:translateX(-50%);font-size:12.5px;color:#0f6e52;white-space:nowrap;">$12,000</div>
+          <div style="position:absolute;left:95%;bottom:28.5%;transform:translateX(-50%);font-size:12.5px;color:#0f6e52;white-space:nowrap;">$12,000</div>
+          <div style="position:absolute;left:0;right:0;bottom:0;display:grid;grid-template-columns:repeat(10,1fr);font-size:12.5px;color:#9aa0a6;text-align:center;">
+            <div>62</div><div>63</div><div>64</div><div>65</div><div>66</div><div>67</div><div>68</div><div>69</div><div>70</div><div>71</div>
+          </div>
+        </div>
+
+        <div style="border-top:1px solid rgba(20,22,26,.1);margin-top:22px;padding-top:16px;display:flex;gap:32px;flex-wrap:wrap;align-items:center;">
+          <div style="display:flex;align-items:center;gap:10px;"><span style="display:block;width:22px;height:10px;background:#0f6e52;opacity:.82;"></span><span style="font-size:12.5px;color:#5a6068;">Both tracks funding</span></div>
+          <div style="display:flex;align-items:center;gap:10px;"><span style="display:block;width:22px;height:10px;background:#0f6e52;opacity:.45;"></span><span style="font-size:12.5px;color:#5a6068;">Your wife's track only</span></div>
+          <div style="font-size:12.5px;color:#9aa0a6;">Axis: age. Gridlines at $10,000 intervals.</div>
+        </div>
+      </div>
+    </div>
+
+    <div style="background:#ffffff;border-bottom:1px solid rgba(20,22,26,.1);padding:64px 40px;">
+      <div style="max-width:1160px;margin:0 auto;">
+        <div style="font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:#0f6e52;margin-bottom:18px;">Passive income</div>
+        <h2 style="font-family:'Instrument Serif',Georgia,serif;font-size:34px;line-height:1.15;letter-spacing:-.01em;font-weight:400;margin:0 0 8px;">Projected income against target, age 61 to 85</h2>
+        <p style="font-size:12.5px;line-height:1.7;color:#5a6068;margin-bottom:38px;max-width:70ch;">Excludes earned income. The band marks the $72,000 – $84,000 target zone. Income before 65 is drawn from existing sources; CPF LIFE begins at 65.</p>
+
+        <div style="position:relative;height:340px;">
+          <svg viewBox="0 0 1000 300" preserveAspectRatio="none" style="width:100%;height:100%;display:block;">
+            <line x1="0" y1="10" x2="1000" y2="10" stroke="rgba(20,22,26,.09)" stroke-width="1"></line>
+            <line x1="0" y1="75" x2="1000" y2="75" stroke="rgba(20,22,26,.09)" stroke-width="1"></line>
+            <line x1="0" y1="140" x2="1000" y2="140" stroke="rgba(20,22,26,.09)" stroke-width="1"></line>
+            <line x1="0" y1="205" x2="1000" y2="205" stroke="rgba(20,22,26,.09)" stroke-width="1"></line>
+            <g data-if="showBand">
+                <rect x="0" y="51.6" width="1000" height="31.2" fill="#0f6e52" opacity=".10"></rect>
+                <line x1="0" y1="51.6" x2="1000" y2="51.6" stroke="rgba(15,110,82,.35)" stroke-width="1"></line>
+                <line x1="0" y1="82.8" x2="1000" y2="82.8" stroke="rgba(15,110,82,.35)" stroke-width="1"></line>
+              </g>
+            <line x1="416.7" y1="62" x2="416.7" y2="215" stroke="rgba(20,22,26,.28)" stroke-width="1" stroke-dasharray="4 4"></line>
+            <polyline data-points="incPath1" fill="none" stroke="#0f6e52" stroke-width="2.75" stroke-linejoin="round"></polyline>
+            <circle cx="166.7" cy="113.7" r="3.5" fill="#0f6e52"></circle>
+            <circle cx="416.7" cy="45.8" r="3.5" fill="#0f6e52"></circle>
+            <line x1="0" y1="270" x2="1000" y2="270" stroke="#14161a" stroke-width="1.5"></line>
+          </svg>
+          <div style="position:absolute;left:0;top:3%;font-size:11px;font-weight:600;letter-spacing:.11em;text-transform:uppercase;color:#0f6e52;white-space:nowrap;">Target income · $72,000 – $84,000</div>
+          <template data-for="incLabels1" data-as="l">
+            <div style="{{ l.style }}">{{ l.text }}</div>
+          </template>
+          <div style="position:absolute;left:41.67%;top:9.3%;transform:translateX(10px);font-size:12.5px;color:#0f6e52;white-space:nowrap;">$86,141</div>
+          <div style="position:absolute;left:41.67%;bottom:16%;transform:translateX(10px);font-size:11px;font-weight:600;letter-spacing:.11em;text-transform:uppercase;color:#9aa0a6;white-space:nowrap;">AGE 71 · CONTRIBUTION ENDS</div>
+          <div style="position:absolute;left:0;right:0;bottom:0;height:16px;font-size:12.5px;color:#9aa0a6;">
+            <span style="position:absolute;left:0;">61</span>
+            <span style="position:absolute;left:16.67%;transform:translateX(-50%);">65</span>
+            <span style="position:absolute;left:37.5%;transform:translateX(-50%);">70</span>
+            <span style="position:absolute;left:58.33%;transform:translateX(-50%);">75</span>
+            <span style="position:absolute;left:79.17%;transform:translateX(-50%);">80</span>
+            <span style="position:absolute;right:0;">85</span>
+          </div>
+        </div>
+
+        <div style="border-top:1px solid rgba(20,22,26,.1);margin-top:22px;padding-top:16px;display:flex;gap:32px;flex-wrap:wrap;align-items:center;">
+          <div style="display:flex;align-items:center;gap:10px;"><span style="display:block;width:22px;height:3px;background:#0f6e52;"></span><span style="font-size:12.5px;color:#5a6068;">Projected passive income</span></div>
+          <div style="display:flex;align-items:center;gap:10px;"><span style="display:block;width:22px;height:10px;background:#0f6e52;opacity:.10;border-top:1px solid rgba(15,110,82,.35);border-bottom:1px solid rgba(15,110,82,.35);"></span><span style="font-size:12.5px;color:#5a6068;">Target zone</span></div>
+          <div style="font-size:12.5px;color:#9aa0a6;">Basis: the household model's year-by-year projection, age 61 to 85. CPF LIFE payout begins at 65.</div>
+        </div>
+
+        <div style="margin-top:56px;border-top:2px solid #14161a;padding-top:26px;">
+          <div style="font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:#b4443a;margin-bottom:18px;">Concentration risk · and the mitigation</div>
+          <div style="display:grid;grid-template-columns:1.2fr 1fr;gap:56px;align-items:start;">
+            <div>
+              <h3 style="font-family:'Instrument Serif',Georgia,serif;font-size:25px;line-height:1.18;font-weight:400;margin:0 0 14px;text-wrap:balance;">Seven dollars in ten of the early passive income is rent</h3>
+              <p style="font-size:14.5px;line-height:1.65;color:#5a6068;margin:0 0 14px;">At 65 the projection is really two lines: $42,000 of rental income and the $18,000 CPF LIFE payout. Rent is 70% of the total. One vacancy, one difficult tenant, one soft leasing year or one major repair lands directly on the household at the moment the plan starts carrying it — and unlike CPF LIFE, none of it is contractually guaranteed.</p>
+              <p style="font-size:14.5px;line-height:1.65;color:#5a6068;margin:0;">That concentration is the reason for the invested tranches. A first dividend stream of $16,649 a year begins at 68 and a second of $9,336 joins at 71 — $25,985 a year that depends on neither a single property nor a single tenant. Rent's share falls from 70% to 49%, and no one asset carries the plan alone.</p>
+            </div>
+            <div style="border-top:1px solid rgba(20,22,26,.12);">
+          <div style="display:flex;justify-content:space-between;align-items:baseline;gap:20px;padding:14px 0;border-bottom:1px solid rgba(20,22,26,.1);">
+            <div style="font-size:12.5px;line-height:1.5;color:#5a6068;">Rent share of passive income, age 65</div>
+            <div style="font-family:'Instrument Serif',Georgia,serif;font-size:25px;line-height:1;white-space:nowrap;">70%</div>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:baseline;gap:20px;padding:14px 0;border-bottom:1px solid rgba(20,22,26,.1);">
+            <div style="font-size:12.5px;line-height:1.5;color:#5a6068;">Rent share of passive income, age 71</div>
+            <div style="font-family:'Instrument Serif',Georgia,serif;font-size:25px;line-height:1;white-space:nowrap;">49%</div>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:baseline;gap:20px;padding:14px 0;border-bottom:1px solid rgba(20,22,26,.1);">
+            <div style="font-size:12.5px;line-height:1.5;color:#5a6068;">Dividend income from age 71</div>
+            <div style="font-family:'Instrument Serif',Georgia,serif;font-size:25px;line-height:1;white-space:nowrap;">$25,985 / yr</div>
+          </div>
+            </div>
+          </div>
+        </div>
+
+        <div style="margin-top:56px;border-top:1px solid rgba(20,22,26,.1);padding-top:34px;">
+          <div style="font-size:11px;font-weight:600;letter-spacing:.11em;text-transform:uppercase;color:#9aa0a6;margin-bottom:8px;">Household balances</div>
+          <h3 style="font-family:'Instrument Serif',Georgia,serif;font-size:25px;line-height:1.18;font-weight:400;margin:0 0 30px;">Cash and investments, age 61 to 85</h3>
+          <div style="position:relative;height:320px;">
+            <svg viewBox="0 0 1000 300" preserveAspectRatio="none" style="width:100%;height:100%;display:block;">
+              <line x1="0" y1="10" x2="1000" y2="10" stroke="rgba(20,22,26,.09)" stroke-width="1"></line>
+              <line x1="0" y1="96.7" x2="1000" y2="96.7" stroke="rgba(20,22,26,.09)" stroke-width="1"></line>
+              <line x1="0" y1="183.3" x2="1000" y2="183.3" stroke="rgba(20,22,26,.09)" stroke-width="1"></line>
+              <polyline data-points="cashPath1" fill="none" stroke="#14161a" stroke-width="1.75" stroke-dasharray="5 4" opacity=".55" stroke-linejoin="round"></polyline>
+              <polyline data-points="invPath1" fill="none" stroke="#0f6e52" stroke-width="2.75" stroke-linejoin="round"></polyline>
+              <line x1="0" y1="270" x2="1000" y2="270" stroke="#14161a" stroke-width="1.5"></line>
+            </svg>
+            <template data-for="balLabels1" data-as="l">
+              <div style="{{ l.style }}">{{ l.text }}</div>
+            </template>
+            <div style="position:absolute;left:0;right:0;bottom:0;height:16px;font-size:12.5px;color:#9aa0a6;">
+              <span style="position:absolute;left:0;">61</span>
+              <span style="position:absolute;left:16.67%;transform:translateX(-50%);">65</span>
+              <span style="position:absolute;left:37.5%;transform:translateX(-50%);">70</span>
+              <span style="position:absolute;left:58.33%;transform:translateX(-50%);">75</span>
+              <span style="position:absolute;left:79.17%;transform:translateX(-50%);">80</span>
+              <span style="position:absolute;right:0;">85</span>
+            </div>
+          </div>
+          <div style="border-top:1px solid rgba(20,22,26,.1);margin-top:22px;padding-top:16px;display:flex;gap:32px;flex-wrap:wrap;align-items:center;">
+            <div style="display:flex;align-items:center;gap:10px;"><span style="display:block;width:22px;height:3px;background:#0f6e52;"></span><span style="font-size:12.5px;color:#5a6068;">Net investments</span></div>
+            <div style="display:flex;align-items:center;gap:10px;"><span style="display:block;width:22px;height:0;border-top:2px dashed rgba(20,22,26,.55);"></span><span style="font-size:12.5px;color:#5a6068;">Net cash</span></div>
+            <div style="font-size:12.5px;color:#9aa0a6;">Gridlines at $200,000 intervals. Portfolio growth assumed at 8% a year while contributions continue, then held flat from age 71; dividends 6% a year, paid monthly. Cash is net of $6,000 a month of household expenses, not inflated.</div>
+          </div>
+        </div>
+
+        <div style="margin-top:56px;border-top:1px solid rgba(20,22,26,.1);padding-top:34px;">
+          <div style="font-size:11px;font-weight:600;letter-spacing:.11em;text-transform:uppercase;color:#9aa0a6;margin-bottom:8px;">Full detail</div>
+          <h3 style="font-family:'Instrument Serif',Georgia,serif;font-size:25px;line-height:1.18;font-weight:400;margin:0 0 26px;">Cash, investments and retirement income</h3>
+          <div style="max-height:520px;overflow-y:auto;">
+            <table style="font-variant-numeric:tabular-nums;">
+              <thead>
+                <tr>
+                  <th style="text-align:left;font-size:11px;font-weight:600;letter-spacing:.11em;text-transform:uppercase;color:#9aa0a6;padding:0 0 12px;border-bottom:1px solid rgba(20,22,26,.12);background:#ffffff;position:sticky;top:0;">Age</th>
+                  <th style="text-align:left;font-size:11px;font-weight:600;letter-spacing:.11em;text-transform:uppercase;color:#9aa0a6;padding:0 0 12px 16px;border-bottom:1px solid rgba(20,22,26,.12);background:#ffffff;position:sticky;top:0;">Year</th>
+                  <th style="text-align:right;font-size:11px;font-weight:600;letter-spacing:.11em;text-transform:uppercase;color:#9aa0a6;padding:0 0 12px 16px;border-bottom:1px solid rgba(20,22,26,.12);white-space:nowrap;background:#ffffff;position:sticky;top:0;">Cash balance</th>
+                  <th style="text-align:right;font-size:11px;font-weight:600;letter-spacing:.11em;text-transform:uppercase;color:#9aa0a6;padding:0 0 12px 16px;border-bottom:1px solid rgba(20,22,26,.12);white-space:nowrap;background:#ffffff;position:sticky;top:0;">Investments</th>
+                  <th style="text-align:right;font-size:11px;font-weight:600;letter-spacing:.11em;text-transform:uppercase;color:#9aa0a6;padding:0 0 12px 16px;border-bottom:1px solid rgba(20,22,26,.12);white-space:nowrap;background:#ffffff;position:sticky;top:0;">Yearly income</th>
+                  <th style="text-align:right;font-size:11px;font-weight:600;letter-spacing:.11em;text-transform:uppercase;color:#9aa0a6;padding:0 0 12px 16px;border-bottom:1px solid rgba(20,22,26,.12);white-space:nowrap;background:#ffffff;position:sticky;top:0;">Monthly income</th>
+                </tr>
+              </thead>
+              <tbody>
+                <template data-for="detail1" data-as="r">
+                  <tr>
+                    <td style="{{ r.ageStyle }}">{{ r.age }}</td>
+                    <td style="text-align:left;font-size:14.5px;padding:12px 0 12px 16px;border-bottom:1px solid rgba(20,22,26,.1);color:#9aa0a6;">{{ r.year }}</td>
+                    <td style="text-align:right;font-size:14.5px;padding:12px 0 12px 16px;border-bottom:1px solid rgba(20,22,26,.1);white-space:nowrap;">{{ r.cash }}</td>
+                    <td style="text-align:right;font-size:14.5px;padding:12px 0 12px 16px;border-bottom:1px solid rgba(20,22,26,.1);white-space:nowrap;">{{ r.inv }}</td>
+                    <td style="text-align:right;font-size:14.5px;padding:12px 0 12px 16px;border-bottom:1px solid rgba(20,22,26,.1);white-space:nowrap;font-weight:500;">{{ r.yearly }}</td>
+                    <td style="text-align:right;font-size:14.5px;padding:12px 0 12px 16px;border-bottom:1px solid rgba(20,22,26,.1);white-space:nowrap;color:#5a6068;">{{ r.monthly }}</td>
+                  </tr>
+                </template>
+              </tbody>
+            </table>
+          </div>
+          <p style="font-size:12.5px;line-height:1.7;color:#9aa0a6;margin-top:16px;">Age 65, marked in emerald, is the year CPF LIFE payout begins. Projected income first enters the target range at 68.</p>
+        </div>
+
+        <div style="background:#f6f5f2;border-radius:5px;padding:16px 18px;margin-top:34px;">
+          <div style="font-size:11px;font-weight:600;letter-spacing:.11em;text-transform:uppercase;color:#9aa0a6;margin-bottom:10px;">A note on the investment bucket</div>
+          <p style="font-size:14.5px;line-height:1.65;color:#5a6068;">Once funds are switched into a dividend-paying fund the account value still fluctuates. It is not a fixed deposit, and how much it moves depends on the fund selected — equity income, REIT, bond. The projection models the portfolio growing at 8% a year through the funding years, then holds the balance flat from age 71 so that only the dividend stream is carried forward. Dividends are assumed at 6% a year on the invested balance, paid out monthly. Any capital appreciation after 71 is upside not reflected here.</p>
+        </div>
+      </div>
+    </div>
+
+    <div data-style="outcomeBand">
+      <div style="max-width:1160px;margin:0 auto;display:flex;justify-content:space-between;align-items:flex-end;gap:40px;flex-wrap:wrap;">
+        <div>
+          <div data-style="outcomeEyebrow">Scenario 1 outcome · target reached at 68</div>
+          <div style="font-family:'Instrument Serif',Georgia,serif;font-size:48px;line-height:1.05;letter-spacing:-.02em;">$76,815 – $86,141</div>
+          <div data-style="outcomeSub">Passive income from age 68 to 71 — inside and above the $72,000 – $84,000 goal</div>
+        </div>
+        <div style="display:grid;grid-template-columns:1fr auto;gap:10px 28px;font-size:14.5px;min-width:340px;">
+          <div data-style="outcomeKey">Investments by age 65</div><div style="text-align:right;white-space:nowrap;font-weight:500;">$330,509</div>
+          <div data-style="outcomeKey">Bank liquidity, age 65</div><div style="text-align:right;white-space:nowrap;font-weight:500;">$369,591</div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <div data-view="both5">
+
+    <div style="background:#ffffff;border-bottom:1px solid rgba(20,22,26,.1);padding:64px 40px;">
+      <div style="max-width:1160px;margin:0 auto;">
+        <div style="font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:#0f6e52;margin-bottom:22px;">Scenario 2 — both invest years 1–5 only</div>
+        <p style="font-size:17px;line-height:1.62;color:#5a6068;max-width:74ch;">Both tracks are funded for the first five years and then stop. The household commits at the $60,000 annual cap while it is contributing, and buys back monthly liquidity sooner. The trade-off is a smaller base compounding for a shorter time.</p>
+      </div>
+    </div>
+
+    <div style="background:#faf9f6;border-bottom:1px solid rgba(20,22,26,.1);padding:64px 40px;">
+      <div style="max-width:1160px;margin:0 auto;">
+        <div style="font-size:11px;font-weight:600;letter-spacing:.11em;text-transform:uppercase;color:#9aa0a6;margin-bottom:18px;">Projected passive income at age 65</div>
+        <div style="display:flex;align-items:flex-end;gap:40px;flex-wrap:wrap;border-bottom:1px solid rgba(20,22,26,.1);padding-bottom:34px;">
+          <div style="font-family:'Instrument Serif',Georgia,serif;font-size:60px;line-height:1.03;letter-spacing:-.02em;color:#0f6e52;">$60,165 <span style="font-size:26px;color:#5a6068;letter-spacing:0;">/ year</span></div>
+          <div style="display:grid;grid-template-columns:1fr auto;gap:8px 28px;font-size:14.5px;line-height:1.65;min-width:340px;flex:1;max-width:460px;">
+            <div style="color:#5a6068;">Rising to, by age 68</div><div style="text-align:right;white-space:nowrap;font-weight:500;">$76,809 / yr</div>
+            <div style="color:#5a6068;">Target range</div><div style="text-align:right;white-space:nowrap;font-weight:500;">$72,000 – $84,000</div>
+            <div style="color:#5a6068;">At age 85</div><div style="text-align:right;white-space:nowrap;font-weight:500;">$84,687 / yr</div>
+          </div>
+        </div>
+
+        <div style="display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid rgba(20,22,26,.1);margin-top:-1px;">
+          <div style="padding:26px 24px 0 0;">
+            <div style="font-size:11px;font-weight:600;letter-spacing:.11em;text-transform:uppercase;color:#9aa0a6;margin-bottom:12px;">Combined annual investment</div>
+            <div style="font-family:'Instrument Serif',Georgia,serif;font-size:31px;line-height:1.12;">$60,000</div>
+            <div style="font-size:12.5px;line-height:1.7;color:#5a6068;margin-top:6px;">Years 1–5 · at the cap</div>
+          </div>
+          <div style="padding:26px 24px 0;border-left:1px solid rgba(20,22,26,.1);">
+            <div style="font-size:11px;font-weight:600;letter-spacing:.11em;text-transform:uppercase;color:#9aa0a6;margin-bottom:12px;">Your track</div>
+            <div style="font-family:'Instrument Serif',Georgia,serif;font-size:31px;line-height:1.12;">$43,000</div>
+            <div style="font-size:12.5px;line-height:1.7;color:#5a6068;margin-top:6px;">Per year · $3,583 monthly</div>
+          </div>
+          <div style="padding:26px 24px 0;border-left:1px solid rgba(20,22,26,.1);">
+            <div style="font-size:11px;font-weight:600;letter-spacing:.11em;text-transform:uppercase;color:#9aa0a6;margin-bottom:12px;">Your wife's track</div>
+            <div style="font-family:'Instrument Serif',Georgia,serif;font-size:31px;line-height:1.12;">$17,000</div>
+            <div style="font-size:12.5px;line-height:1.7;color:#5a6068;margin-top:6px;">Per year · $1,417 monthly</div>
+          </div>
+          <div style="padding:26px 0 0 24px;border-left:1px solid rgba(20,22,26,.1);">
+            <div style="font-size:11px;font-weight:600;letter-spacing:.11em;text-transform:uppercase;color:#9aa0a6;margin-bottom:12px;">Total capital deployed</div>
+            <div style="font-family:'Instrument Serif',Georgia,serif;font-size:31px;line-height:1.12;">$300,000</div>
+            <div style="font-size:12.5px;line-height:1.7;color:#5a6068;margin-top:6px;">$215,000 you · $85,000 your wife</div>
+          </div>
+        </div>
+
+        <div style="border-left:2px solid #0f6e52;background:#f6f5f2;padding:16px 20px;margin-top:40px;">
+          <div style="font-size:11px;font-weight:600;letter-spacing:.11em;text-transform:uppercase;color:#0f6e52;margin-bottom:6px;">Welcome bonus</div>
+          <div style="font-size:14.5px;line-height:1.65;color:#5a6068;">Both tracks are funded for five years and then left invested, so both sit on the <strong style="color:#14161a;font-weight:600;">5 + 5 year plan</strong> and both earn the <strong style="color:#14161a;font-weight:600;">30% welcome bonus</strong>. As in Scenario 1, the recommendation is to fund <strong style="color:#14161a;font-weight:600;">year one as a single lump sum</strong> so the bonus is secured on it in full, then switch to <strong style="color:#14161a;font-weight:600;">monthly dollar-cost averaging from year two onwards</strong>.</div>
+          <div style="font-size:12.5px;line-height:1.6;color:#9aa0a6;margin-top:10px;">Great Eastern's welcome bonus is 30% on the 5 + 5 year plan and 40% on the 10 year plan. Dollar figures below assume the bonus is calculated on the year-one premium — to be confirmed against the policy illustration.</div>
+        </div>
+
+        <div style="display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid rgba(20,22,26,.1);margin-top:34px;">
+          <div style="padding:26px 24px 0 0;">
+            <div style="font-size:11px;font-weight:600;letter-spacing:.11em;text-transform:uppercase;color:#0f6e52;margin-bottom:12px;">Your bonus · 30%</div>
+            <div style="font-family:'Instrument Serif',Georgia,serif;font-size:31px;line-height:1.12;color:#0f6e52;">$12,900</div>
+            <div style="font-size:12.5px;line-height:1.7;color:#5a6068;margin-top:6px;">assumed on the year-one premium of $43,000</div>
+          </div>
+          <div style="padding:26px 24px 0;border-left:1px solid rgba(20,22,26,.1);">
+            <div style="font-size:11px;font-weight:600;letter-spacing:.11em;text-transform:uppercase;color:#0f6e52;margin-bottom:12px;">Your wife's bonus · 30%</div>
+            <div style="font-family:'Instrument Serif',Georgia,serif;font-size:31px;line-height:1.12;color:#0f6e52;">$5,100</div>
+            <div style="font-size:12.5px;line-height:1.7;color:#5a6068;margin-top:6px;">assumed on the year-one premium of $17,000</div>
+          </div>
+          <div style="padding:26px 0 0 24px;border-left:1px solid rgba(20,22,26,.1);">
+            <div style="font-size:11px;font-weight:600;letter-spacing:.11em;text-transform:uppercase;color:#9aa0a6;margin-bottom:12px;">Combined welcome bonus</div>
+            <div style="font-family:'Instrument Serif',Georgia,serif;font-size:31px;line-height:1.12;">$18,000</div>
+            <div style="font-size:12.5px;line-height:1.7;color:#5a6068;margin-top:6px;">on the year-one combined premium of $60,000</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div style="background:#ffffff;border-bottom:1px solid rgba(20,22,26,.1);padding:52px 40px;">
+      <div style="max-width:1160px;margin:0 auto;">
+        <div style="font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:#0f6e52;margin-bottom:18px;">Contributions</div>
+        <h2 style="font-family:'Instrument Serif',Georgia,serif;font-size:34px;line-height:1.15;letter-spacing:-.01em;font-weight:400;margin:0 0 34px;">Five years at your budget, then nothing</h2>
+        <div style="position:relative;height:260px;">
+          <svg viewBox="0 0 1000 260" preserveAspectRatio="none" style="width:100%;height:100%;display:block;">
+            <line x1="0" y1="20" x2="1000" y2="20" stroke="rgba(20,22,26,.09)" stroke-width="1"></line>
+            <line x1="0" y1="90" x2="1000" y2="90" stroke="rgba(20,22,26,.09)" stroke-width="1"></line>
+            <line x1="0" y1="160" x2="1000" y2="160" stroke="rgba(20,22,26,.09)" stroke-width="1"></line>
+            <rect x="21" y="20" width="58" height="210" fill="#0f6e52" opacity=".82"></rect>
+            <rect x="121" y="20" width="58" height="210" fill="#0f6e52" opacity=".82"></rect>
+            <rect x="221" y="20" width="58" height="210" fill="#0f6e52" opacity=".82"></rect>
+            <rect x="321" y="20" width="58" height="210" fill="#0f6e52" opacity=".82"></rect>
+            <rect x="421" y="20" width="58" height="210" fill="#0f6e52" opacity=".82"></rect>
+            <line x1="0" y1="230" x2="1000" y2="230" stroke="#14161a" stroke-width="1.5"></line>
+          </svg>
+          <div style="position:absolute;left:5%;bottom:93%;transform:translateX(-50%);font-size:12.5px;color:#0f6e52;white-space:nowrap;">$60,000</div>
+          <div style="position:absolute;left:75%;bottom:14%;font-size:12.5px;color:#9aa0a6;white-space:nowrap;">No further contributions</div>
+          <div style="position:absolute;left:0;right:0;bottom:0;display:grid;grid-template-columns:repeat(10,1fr);font-size:12.5px;color:#9aa0a6;text-align:center;">
+            <div>62</div><div>63</div><div>64</div><div>65</div><div>66</div><div>67</div><div>68</div><div>69</div><div>70</div><div>71</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div style="background:#faf9f6;border-bottom:1px solid rgba(20,22,26,.1);padding:64px 40px;">
+      <div style="max-width:1160px;margin:0 auto;">
+        <div style="font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:#0f6e52;margin-bottom:18px;">Passive income</div>
+        <h2 style="font-family:'Instrument Serif',Georgia,serif;font-size:34px;line-height:1.15;letter-spacing:-.01em;font-weight:400;margin:0 0 8px;">Projected income against target, age 61 to 85</h2>
+        <p style="font-size:12.5px;line-height:1.7;color:#5a6068;margin-bottom:38px;max-width:70ch;">Excludes earned income. The band marks the $72,000 – $84,000 target zone.</p>
+        <div style="position:relative;height:340px;">
+          <svg viewBox="0 0 1000 300" preserveAspectRatio="none" style="width:100%;height:100%;display:block;">
+            <line x1="0" y1="10" x2="1000" y2="10" stroke="rgba(20,22,26,.09)" stroke-width="1"></line>
+            <line x1="0" y1="75" x2="1000" y2="75" stroke="rgba(20,22,26,.09)" stroke-width="1"></line>
+            <line x1="0" y1="140" x2="1000" y2="140" stroke="rgba(20,22,26,.09)" stroke-width="1"></line>
+            <line x1="0" y1="205" x2="1000" y2="205" stroke="rgba(20,22,26,.09)" stroke-width="1"></line>
+            <g data-if="showBand">
+                <rect x="0" y="51.6" width="1000" height="31.2" fill="#0f6e52" opacity=".10"></rect>
+                <line x1="0" y1="51.6" x2="1000" y2="51.6" stroke="rgba(15,110,82,.35)" stroke-width="1"></line>
+                <line x1="0" y1="82.8" x2="1000" y2="82.8" stroke="rgba(15,110,82,.35)" stroke-width="1"></line>
+              </g>
+            <polyline data-points="incPath2" fill="none" stroke="#0f6e52" stroke-width="2.75" stroke-linejoin="round"></polyline>
+            <circle cx="166.7" cy="113.7" r="3.5" fill="#0f6e52"></circle>
+            <circle cx="416.7" cy="49.8" r="3.5" fill="#0f6e52"></circle>
+            <line x1="0" y1="270" x2="1000" y2="270" stroke="#14161a" stroke-width="1.5"></line>
+          </svg>
+          <div style="position:absolute;left:0;top:3%;font-size:11px;font-weight:600;letter-spacing:.11em;text-transform:uppercase;color:#0f6e52;white-space:nowrap;">Target income · $72,000 – $84,000</div>
+          <template data-for="incLabels2" data-as="l">
+            <div style="{{ l.style }}">{{ l.text }}</div>
+          </template>
+          <div style="position:absolute;left:41.67%;top:10.6%;transform:translateX(10px);font-size:12.5px;color:#0f6e52;white-space:nowrap;">$84,598</div>
+          <div style="position:absolute;left:0;right:0;bottom:0;height:16px;font-size:12.5px;color:#9aa0a6;">
+            <span style="position:absolute;left:0;">61</span>
+            <span style="position:absolute;left:16.67%;transform:translateX(-50%);">65</span>
+            <span style="position:absolute;left:37.5%;transform:translateX(-50%);">70</span>
+            <span style="position:absolute;left:58.33%;transform:translateX(-50%);">75</span>
+            <span style="position:absolute;left:79.17%;transform:translateX(-50%);">80</span>
+            <span style="position:absolute;right:0;">85</span>
+          </div>
+        </div>
+        <div style="border-top:1px solid rgba(20,22,26,.1);margin-top:22px;padding-top:16px;font-size:12.5px;color:#9aa0a6;">Basis: the household model's year-by-year projection, age 61 to 85. Income plateaus at $84,598 from age 71.</div>
+
+        <div style="margin-top:56px;border-top:2px solid #14161a;padding-top:26px;">
+          <div style="font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:#b4443a;margin-bottom:18px;">Concentration risk · and the mitigation</div>
+          <div style="display:grid;grid-template-columns:1.2fr 1fr;gap:56px;align-items:start;">
+            <div>
+              <h3 style="font-family:'Instrument Serif',Georgia,serif;font-size:25px;line-height:1.18;font-weight:400;margin:0 0 14px;text-wrap:balance;">Seven dollars in ten of the early passive income is rent</h3>
+              <p style="font-size:14.5px;line-height:1.65;color:#5a6068;margin:0 0 14px;">At 65 the projection is really two lines: $42,000 of rental income and the $18,000 CPF LIFE payout. Rent is 70% of the total. One vacancy, one difficult tenant, one soft leasing year or one major repair lands directly on the household at the moment the plan starts carrying it — and unlike CPF LIFE, none of it is contractually guaranteed.</p>
+              <p style="font-size:14.5px;line-height:1.65;color:#5a6068;margin:0;">That concentration is the reason for the invested tranches. A first dividend stream of $16,649 a year begins at 68 and a second of $7,782 joins at 71 — $24,430 a year that depends on neither a single property nor a single tenant. Rent's share falls from 70% to 50%, and no one asset carries the plan alone.</p>
+            </div>
+            <div style="border-top:1px solid rgba(20,22,26,.12);">
+          <div style="display:flex;justify-content:space-between;align-items:baseline;gap:20px;padding:14px 0;border-bottom:1px solid rgba(20,22,26,.1);">
+            <div style="font-size:12.5px;line-height:1.5;color:#5a6068;">Rent share of passive income, age 65</div>
+            <div style="font-family:'Instrument Serif',Georgia,serif;font-size:25px;line-height:1;white-space:nowrap;">70%</div>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:baseline;gap:20px;padding:14px 0;border-bottom:1px solid rgba(20,22,26,.1);">
+            <div style="font-size:12.5px;line-height:1.5;color:#5a6068;">Rent share of passive income, age 71</div>
+            <div style="font-family:'Instrument Serif',Georgia,serif;font-size:25px;line-height:1;white-space:nowrap;">50%</div>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:baseline;gap:20px;padding:14px 0;border-bottom:1px solid rgba(20,22,26,.1);">
+            <div style="font-size:12.5px;line-height:1.5;color:#5a6068;">Dividend income from age 71</div>
+            <div style="font-family:'Instrument Serif',Georgia,serif;font-size:25px;line-height:1;white-space:nowrap;">$24,430 / yr</div>
+          </div>
+            </div>
+          </div>
+        </div>
+
+        <div style="margin-top:56px;border-top:1px solid rgba(20,22,26,.1);padding-top:34px;">
+          <div style="font-size:11px;font-weight:600;letter-spacing:.11em;text-transform:uppercase;color:#9aa0a6;margin-bottom:8px;">Household balances</div>
+          <h3 style="font-family:'Instrument Serif',Georgia,serif;font-size:25px;line-height:1.18;font-weight:400;margin:0 0 30px;">Cash and investments, age 61 to 85</h3>
+          <div style="position:relative;height:320px;">
+            <svg viewBox="0 0 1000 300" preserveAspectRatio="none" style="width:100%;height:100%;display:block;">
+              <line x1="0" y1="10" x2="1000" y2="10" stroke="rgba(20,22,26,.09)" stroke-width="1"></line>
+              <line x1="0" y1="96.7" x2="1000" y2="96.7" stroke="rgba(20,22,26,.09)" stroke-width="1"></line>
+              <line x1="0" y1="183.3" x2="1000" y2="183.3" stroke="rgba(20,22,26,.09)" stroke-width="1"></line>
+              <polyline data-points="cashPath2" fill="none" stroke="#14161a" stroke-width="1.75" stroke-dasharray="5 4" opacity=".55" stroke-linejoin="round"></polyline>
+              <polyline data-points="invPath2" fill="none" stroke="#0f6e52" stroke-width="2.75" stroke-linejoin="round"></polyline>
+              <line x1="0" y1="270" x2="1000" y2="270" stroke="#14161a" stroke-width="1.5"></line>
+            </svg>
+            <template data-for="balLabels2" data-as="l">
+              <div style="{{ l.style }}">{{ l.text }}</div>
+            </template>
+            <div style="position:absolute;left:0;right:0;bottom:0;height:16px;font-size:12.5px;color:#9aa0a6;">
+              <span style="position:absolute;left:0;">61</span>
+              <span style="position:absolute;left:16.67%;transform:translateX(-50%);">65</span>
+              <span style="position:absolute;left:37.5%;transform:translateX(-50%);">70</span>
+              <span style="position:absolute;left:58.33%;transform:translateX(-50%);">75</span>
+              <span style="position:absolute;left:79.17%;transform:translateX(-50%);">80</span>
+              <span style="position:absolute;right:0;">85</span>
+            </div>
+          </div>
+          <div style="border-top:1px solid rgba(20,22,26,.1);margin-top:22px;padding-top:16px;display:flex;gap:32px;flex-wrap:wrap;align-items:center;">
+            <div style="display:flex;align-items:center;gap:10px;"><span style="display:block;width:22px;height:3px;background:#0f6e52;"></span><span style="font-size:12.5px;color:#5a6068;">Net investments</span></div>
+            <div style="display:flex;align-items:center;gap:10px;"><span style="display:block;width:22px;height:0;border-top:2px dashed rgba(20,22,26,.55);"></span><span style="font-size:12.5px;color:#5a6068;">Net cash</span></div>
+            <div style="font-size:12.5px;color:#9aa0a6;">Gridlines at $200,000 intervals. Cash rebuilds faster here because funding stops after year five. Same assumptions: 8% a year portfolio growth, dividends 6% a year paid monthly, $6,000 a month of expenses without inflation.</div>
+          </div>
+        </div>
+
+        <div style="margin-top:56px;border-top:1px solid rgba(20,22,26,.1);padding-top:34px;">
+          <div style="font-size:11px;font-weight:600;letter-spacing:.11em;text-transform:uppercase;color:#9aa0a6;margin-bottom:8px;">Full detail</div>
+          <h3 style="font-family:'Instrument Serif',Georgia,serif;font-size:25px;line-height:1.18;font-weight:400;margin:0 0 26px;">Cash, investments and retirement income</h3>
+          <div style="max-height:520px;overflow-y:auto;">
+            <table style="font-variant-numeric:tabular-nums;">
+              <thead>
+                <tr>
+                  <th style="text-align:left;font-size:11px;font-weight:600;letter-spacing:.11em;text-transform:uppercase;color:#9aa0a6;padding:0 0 12px;border-bottom:1px solid rgba(20,22,26,.12);background:#faf9f6;position:sticky;top:0;">Age</th>
+                  <th style="text-align:left;font-size:11px;font-weight:600;letter-spacing:.11em;text-transform:uppercase;color:#9aa0a6;padding:0 0 12px 16px;border-bottom:1px solid rgba(20,22,26,.12);background:#faf9f6;position:sticky;top:0;">Year</th>
+                  <th style="text-align:right;font-size:11px;font-weight:600;letter-spacing:.11em;text-transform:uppercase;color:#9aa0a6;padding:0 0 12px 16px;border-bottom:1px solid rgba(20,22,26,.12);white-space:nowrap;background:#faf9f6;position:sticky;top:0;">Cash balance</th>
+                  <th style="text-align:right;font-size:11px;font-weight:600;letter-spacing:.11em;text-transform:uppercase;color:#9aa0a6;padding:0 0 12px 16px;border-bottom:1px solid rgba(20,22,26,.12);white-space:nowrap;background:#faf9f6;position:sticky;top:0;">Investments</th>
+                  <th style="text-align:right;font-size:11px;font-weight:600;letter-spacing:.11em;text-transform:uppercase;color:#9aa0a6;padding:0 0 12px 16px;border-bottom:1px solid rgba(20,22,26,.12);white-space:nowrap;background:#faf9f6;position:sticky;top:0;">Yearly income</th>
+                  <th style="text-align:right;font-size:11px;font-weight:600;letter-spacing:.11em;text-transform:uppercase;color:#9aa0a6;padding:0 0 12px 16px;border-bottom:1px solid rgba(20,22,26,.12);white-space:nowrap;background:#faf9f6;position:sticky;top:0;">Monthly income</th>
+                </tr>
+              </thead>
+              <tbody>
+                <template data-for="detail2" data-as="r">
+                  <tr>
+                    <td style="{{ r.ageStyle }}">{{ r.age }}</td>
+                    <td style="text-align:left;font-size:14.5px;padding:12px 0 12px 16px;border-bottom:1px solid rgba(20,22,26,.1);color:#9aa0a6;">{{ r.year }}</td>
+                    <td style="text-align:right;font-size:14.5px;padding:12px 0 12px 16px;border-bottom:1px solid rgba(20,22,26,.1);white-space:nowrap;">{{ r.cash }}</td>
+                    <td style="text-align:right;font-size:14.5px;padding:12px 0 12px 16px;border-bottom:1px solid rgba(20,22,26,.1);white-space:nowrap;">{{ r.inv }}</td>
+                    <td style="text-align:right;font-size:14.5px;padding:12px 0 12px 16px;border-bottom:1px solid rgba(20,22,26,.1);white-space:nowrap;font-weight:500;">{{ r.yearly }}</td>
+                    <td style="text-align:right;font-size:14.5px;padding:12px 0 12px 16px;border-bottom:1px solid rgba(20,22,26,.1);white-space:nowrap;color:#5a6068;">{{ r.monthly }}</td>
+                  </tr>
+                </template>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div data-style="outcomeBand">
+      <div style="max-width:1160px;margin:0 auto;display:flex;justify-content:space-between;align-items:flex-end;gap:40px;flex-wrap:wrap;">
+        <div>
+          <div data-style="outcomeEyebrow">Scenario 2 outcome · target reached at 68</div>
+          <div style="font-family:'Instrument Serif',Georgia,serif;font-size:48px;line-height:1.05;letter-spacing:-.02em;">$76,809 – $84,598</div>
+          <div data-style="outcomeSub">Passive income from age 68 to 71 — the same arrival age as Scenario 1</div>
+        </div>
+        <div style="display:grid;grid-template-columns:1fr auto;gap:10px 28px;font-size:14.5px;min-width:340px;">
+          <div data-style="outcomeKey">Investments by age 65</div><div style="text-align:right;white-space:nowrap;font-weight:500;">$342,902</div>
+          <div data-style="outcomeKey">Bank liquidity, age 65</div><div style="text-align:right;white-space:nowrap;font-weight:500;">$345,577</div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <div data-view="comparison">
+
+    <div style="background:#ffffff;border-bottom:1px solid rgba(20,22,26,.1);padding:64px 40px;">
+      <div style="max-width:1160px;margin:0 auto;">
+        <div style="font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:#0f6e52;margin-bottom:22px;">Comparison</div>
+        <h2 style="font-family:'Instrument Serif',Georgia,serif;font-size:34px;line-height:1.15;letter-spacing:-.01em;font-weight:400;margin:0 0 20px;max-width:28ch;text-wrap:balance;">Both reach the target at 68. They diverge afterwards.</h2>
+        <p style="font-size:17px;line-height:1.62;color:#5a6068;max-width:74ch;">The two scenarios do not deploy the same amount of capital. Scenario 1 invests $336,000 against Scenario 2's $300,000 — a $36,000 difference that optimises savings growth and addresses inflation risk.</p>
+      </div>
+    </div>
+
+    <div style="background:#faf9f6;border-bottom:1px solid rgba(20,22,26,.1);padding:64px 40px;">
+      <div style="max-width:1160px;margin:0 auto;">
+        <div style="font-size:11px;font-weight:600;letter-spacing:.11em;text-transform:uppercase;color:#9aa0a6;margin-bottom:34px;">Passive income · Scenario 1 against Scenario 2</div>
+        <div style="position:relative;height:340px;">
+          <svg viewBox="0 0 1000 300" preserveAspectRatio="none" style="width:100%;height:100%;display:block;">
+            <line x1="0" y1="10" x2="1000" y2="10" stroke="rgba(20,22,26,.09)" stroke-width="1"></line>
+            <line x1="0" y1="75" x2="1000" y2="75" stroke="rgba(20,22,26,.09)" stroke-width="1"></line>
+            <line x1="0" y1="140" x2="1000" y2="140" stroke="rgba(20,22,26,.09)" stroke-width="1"></line>
+            <line x1="0" y1="205" x2="1000" y2="205" stroke="rgba(20,22,26,.09)" stroke-width="1"></line>
+            <g data-if="showBand">
+                <rect x="0" y="51.6" width="1000" height="31.2" fill="#0f6e52" opacity=".10"></rect>
+                <line x1="0" y1="51.6" x2="1000" y2="51.6" stroke="rgba(15,110,82,.35)" stroke-width="1"></line>
+                <line x1="0" y1="82.8" x2="1000" y2="82.8" stroke="rgba(15,110,82,.35)" stroke-width="1"></line>
+              </g>
+            <line x1="416.7" y1="75" x2="416.7" y2="215" stroke="rgba(20,22,26,.28)" stroke-width="1" stroke-dasharray="4 4"></line>
+            <polyline data-points="incPath1" fill="none" stroke="#0f6e52" stroke-width="2.75" stroke-linejoin="round"></polyline>
+            <polyline data-points="incPath2" fill="none" stroke="#14161a" stroke-width="1.75" stroke-dasharray="5 4" opacity=".55" stroke-linejoin="round"></polyline>
+            <line x1="0" y1="270" x2="1000" y2="270" stroke="#14161a" stroke-width="1.5"></line>
+          </svg>
+          <div style="position:absolute;left:0;top:3%;font-size:11px;font-weight:600;letter-spacing:.11em;text-transform:uppercase;color:#0f6e52;white-space:nowrap;">Target income · $72,000 – $84,000</div>
+          <div style="position:absolute;left:41.67%;top:9.3%;transform:translateX(10px);font-size:12.5px;color:#0f6e52;white-space:nowrap;">$86,141</div>
+          <div style="position:absolute;left:41.67%;top:18.5%;transform:translateX(10px);font-size:12.5px;color:#5a6068;white-space:nowrap;">$84,598</div>
+          <div style="position:absolute;left:41.67%;bottom:16%;transform:translateX(10px);font-size:11px;font-weight:600;letter-spacing:.11em;text-transform:uppercase;color:#9aa0a6;white-space:nowrap;">Age 71 · the gap opens</div>
+          <div style="position:absolute;left:0;right:0;bottom:0;height:16px;font-size:12.5px;color:#9aa0a6;">
+            <span style="position:absolute;left:0;">61</span>
+            <span style="position:absolute;left:16.67%;transform:translateX(-50%);">65</span>
+            <span style="position:absolute;left:37.5%;transform:translateX(-50%);">70</span>
+            <span style="position:absolute;left:58.33%;transform:translateX(-50%);">75</span>
+            <span style="position:absolute;left:79.17%;transform:translateX(-50%);">80</span>
+            <span style="position:absolute;right:0;">85</span>
+          </div>
+        </div>
+        <div style="border-top:1px solid rgba(20,22,26,.1);margin-top:22px;padding-top:16px;display:flex;gap:32px;flex-wrap:wrap;align-items:center;">
+          <div style="display:flex;align-items:center;gap:10px;"><span style="display:block;width:22px;height:3px;background:#0f6e52;"></span><span style="font-size:12.5px;color:#5a6068;">Scenario 1 · staggered</span></div>
+          <div style="display:flex;align-items:center;gap:10px;"><span style="display:block;width:22px;height:0;border-top:2px dashed rgba(20,22,26,.55);"></span><span style="font-size:12.5px;color:#5a6068;">Scenario 2 · both five-year</span></div>
+          <div style="font-size:12.5px;color:#9aa0a6;">Both lines are the model's year-by-year projection. The dashed age-71 marker is the last funded year of Scenario 1.</div>
+        </div>
+      </div>
+    </div>
+
+    <div style="background:#ffffff;border-bottom:1px solid rgba(20,22,26,.1);padding:64px 40px;">
+      <div style="max-width:1160px;margin:0 auto;">
+        <div style="font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:#0f6e52;margin-bottom:18px;">Where they differ</div>
+        <h2 style="font-family:'Instrument Serif',Georgia,serif;font-size:34px;line-height:1.15;letter-spacing:-.01em;font-weight:400;margin:0 0 8px;">Year by year</h2>
+        <p style="font-size:12.5px;line-height:1.7;color:#5a6068;margin-bottom:26px;max-width:70ch;">Differences are Scenario 1 less Scenario 2.</p>
+
+        <div style="display:flex;gap:0;border-bottom:1px solid rgba(20,22,26,.12);margin-bottom:0;">
+          <button type="button" data-on="goIncome" data-style="tabIncome">Income</button>
+          <button type="button" data-on="goInvest" data-style="tabInvest">Investments</button>
+          <button type="button" data-on="goCash" data-style="tabCash">Cash</button>
+        </div>
+
+        <div style="max-height:520px;overflow-y:auto;">
+          <table style="font-variant-numeric:tabular-nums;">
+            <thead>
+              <tr>
+                <th style="text-align:left;font-size:11px;font-weight:600;letter-spacing:.11em;text-transform:uppercase;color:#9aa0a6;padding:16px 0 12px;border-bottom:1px solid rgba(20,22,26,.1);background:#ffffff;position:sticky;top:0;">Age</th>
+                <th style="text-align:right;font-size:11px;font-weight:600;letter-spacing:.11em;text-transform:uppercase;color:#0f6e52;padding:16px 0 12px 16px;border-bottom:1px solid rgba(20,22,26,.1);white-space:nowrap;background:#ffffff;position:sticky;top:0;">Scenario 1</th>
+                <th style="text-align:right;font-size:11px;font-weight:600;letter-spacing:.11em;text-transform:uppercase;color:#9aa0a6;padding:16px 0 12px 16px;border-bottom:1px solid rgba(20,22,26,.1);white-space:nowrap;background:#ffffff;position:sticky;top:0;">Scenario 2</th>
+                <th style="text-align:right;font-size:11px;font-weight:600;letter-spacing:.11em;text-transform:uppercase;color:#9aa0a6;padding:16px 0 12px 16px;border-bottom:1px solid rgba(20,22,26,.1);white-space:nowrap;background:#ffffff;position:sticky;top:0;">Difference</th>
+              </tr>
+            </thead>
+            <tbody>
+              <template data-for="cmpRows" data-as="c">
+                <tr>
+                  <td style="text-align:left;font-size:14.5px;padding:12px 0;border-bottom:1px solid rgba(20,22,26,.1);color:#5a6068;">{{ c.label }}</td>
+                  <td style="text-align:right;font-size:14.5px;padding:12px 0 12px 16px;border-bottom:1px solid rgba(20,22,26,.1);white-space:nowrap;">{{ c.s1 }}</td>
+                  <td style="text-align:right;font-size:14.5px;padding:12px 0 12px 16px;border-bottom:1px solid rgba(20,22,26,.1);white-space:nowrap;">{{ c.s2 }}</td>
+                  <td style="text-align:right;font-size:14.5px;padding:12px 0 12px 16px;border-bottom:1px solid rgba(20,22,26,.1);white-space:nowrap;font-weight:500;color:{{ c.color }};">{{ c.delta }}</td>
+                </tr>
+              </template>
+            </tbody>
+          </table>
+        </div>
+        <p style="font-size:12.5px;line-height:1.7;color:#5a6068;margin-top:16px;max-width:88ch;" data-text="cmpCaption"></p>
+      </div>
+    </div>
+
+    <div style="background:#f6f5f2;border-bottom:1px solid rgba(20,22,26,.1);padding:64px 40px;">
+      <div style="max-width:1160px;margin:0 auto;">
+        <div style="font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:#0f6e52;margin-bottom:18px;">The judgement</div>
+        <h2 style="font-family:'Instrument Serif',Georgia,serif;font-size:34px;line-height:1.15;letter-spacing:-.01em;font-weight:400;margin:0 0 38px;max-width:30ch;text-wrap:balance;">Front-loading is not wrong. It is a trade-off.</h2>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:0 40px;border-top:1px solid rgba(20,22,26,.12);">
+          <div style="padding:26px 0 26px 0;border-bottom:1px solid rgba(20,22,26,.1);">
+            <div style="font-family:'Instrument Serif',Georgia,serif;font-size:25px;line-height:1.18;margin-bottom:10px;">Time still shows up in the outcome</div>
+            <p style="font-size:14.5px;line-height:1.65;color:#5a6068;">Scenario 1 provides roughly $1,540 to $1,550 a year more than Scenario 2 in every year from 71 to 90, and ends with a $25,916 larger invested base by age 85.&nbsp;</p>
+          </div>
+          <div style="padding:26px 0;border-bottom:1px solid rgba(20,22,26,.1);">
+            <div style="font-family:'Instrument Serif',Georgia,serif;font-size:25px;line-height:1.18;margin-bottom:10px;">What front-loading buys</div>
+            <p style="font-size:14.5px;line-height:1.65;color:#5a6068;">Liquidity, sooner: a $12,822 cash advantage by age 85, and five fewer years of monthly commitment. The cost is a smaller base compounding for a shorter period.</p>
+          </div>
+          <div style="padding:26px 0;">
+            <div style="font-family:'Instrument Serif',Georgia,serif;font-size:25px;line-height:1.18;margin-bottom:10px;">Same arrival, different afterwards</div>
+            <p style="font-size:14.5px;line-height:1.65;color:#5a6068;">Both scenarios reach $60,000 a year at age 65. The choice is not about which gets you there sooner. It is about what the money keeps doing once you have arrived.</p>
+          </div>
+          <div style="padding:26px 0;">
+            <div style="font-family:'Instrument Serif',Georgia,serif;font-size:25px;line-height:1.18;margin-bottom:10px;">My recommendation</div>
+            <p style="font-size:14.5px;line-height:1.65;color:#5a6068;">Use the full horizon. The averaging benefit, the idle-cash cost and the higher post-70 income all point the same way, and the monthly figure stays inside your cap throughout.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div data-style="outcomeBand">
+      <div style="max-width:1160px;margin:0 auto;display:flex;justify-content:space-between;align-items:flex-end;gap:40px;flex-wrap:wrap;">
+        <div>
+          <div data-style="outcomeEyebrow">Outcome snapshot at age 85</div>
+          <div style="font-family:'Instrument Serif',Georgia,serif;font-size:48px;line-height:1.05;letter-spacing:-.02em;">+$25,916</div>
+          <div data-style="outcomeSub">Scenario 1's investment base advantage over Scenario 2 by age 85</div>
+        </div>
+        <div style="display:grid;grid-template-columns:1fr auto;gap:10px 28px;font-size:14.5px;min-width:340px;">
+          <div data-style="outcomeKey">Scenario 1 income at 85</div><div style="text-align:right;white-space:nowrap;font-weight:500;">$86,234 / yr</div>
+          <div data-style="outcomeKey">Scenario 2 income at 85</div><div style="text-align:right;white-space:nowrap;font-weight:500;">$84,687 / yr</div>
+          <div data-style="outcomeKey">Scenario 2 cash edge at 85</div><div style="text-align:right;white-space:nowrap;font-weight:500;">+$12,822</div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <div style="background:#faf9f6;padding:64px 40px 0;">
+    <div style="max-width:1160px;margin:0 auto;">
+      <div style="font-size:11px;font-weight:600;letter-spacing:.11em;text-transform:uppercase;color:#0f6e52;border-top:2px solid #14161a;padding-top:22px;">Key assumptions</div>
+      <div style="display:grid;grid-template-columns:repeat(4,1fr);">
+        <div style="padding:26px 24px 0 0;">
+          <div style="font-size:11px;font-weight:600;letter-spacing:.11em;text-transform:uppercase;color:#9aa0a6;margin-bottom:12px;">Portfolio growth</div>
+          <div style="font-family:'Instrument Serif',Georgia,serif;font-size:31px;line-height:1.12;">8% p.a.</div>
+          <div style="font-size:12.5px;line-height:1.7;color:#5a6068;margin-top:6px;">Modelled while contributions continue; held flat from age 71</div>
+        </div>
+        <div style="padding:26px 24px 0 24px;border-left:1px solid rgba(20,22,26,.1);">
+          <div style="font-size:11px;font-weight:600;letter-spacing:.11em;text-transform:uppercase;color:#9aa0a6;margin-bottom:12px;">Dividend payout</div>
+          <div style="font-family:'Instrument Serif',Georgia,serif;font-size:31px;line-height:1.12;">6% p.a.</div>
+          <div style="font-size:12.5px;line-height:1.7;color:#5a6068;margin-top:6px;">Paid out monthly on the invested balance</div>
+        </div>
+        <div style="padding:26px 24px 0 24px;border-left:1px solid rgba(20,22,26,.1);">
+          <div style="font-size:11px;font-weight:600;letter-spacing:.11em;text-transform:uppercase;color:#9aa0a6;margin-bottom:12px;">Household expenses</div>
+          <div style="font-family:'Instrument Serif',Georgia,serif;font-size:31px;line-height:1.12;">$6,000 / mo</div>
+          <div style="font-size:12.5px;line-height:1.7;color:#5a6068;margin-top:6px;">Held constant — cash flow is not inflation-adjusted</div>
+        </div>
+        <div style="padding:26px 0 0 24px;border-left:1px solid rgba(20,22,26,.1);">
+          <div style="font-size:11px;font-weight:600;letter-spacing:.11em;text-transform:uppercase;color:#9aa0a6;margin-bottom:12px;">Target passive income</div>
+          <div style="font-family:'Instrument Serif',Georgia,serif;font-size:31px;line-height:1.12;">$72,000 – $84,000</div>
+          <div style="font-size:12.5px;line-height:1.7;color:#5a6068;margin-top:6px;">The band marked on every income chart</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div style="background:#faf9f6;padding:64px 40px 80px;">
+    <div style="max-width:1160px;margin:0 auto;">
+      <div style="font-size:11px;font-weight:600;letter-spacing:.11em;text-transform:uppercase;color:#9aa0a6;border-top:2px solid #14161a;padding-top:22px;margin-bottom:20px;">Assumptions and disclaimers</div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:40px;">
+        <p style="font-size:12.5px;line-height:1.7;color:#5a6068;">Figures for both scenarios are illustrative projections drawn from the household Networth Tracker and its five-year counterpart: salary growth 0.5% a year, inflation 3% a year, CPF LIFE payout from age 65. Investment returns are modelled on the underlying portfolio allocation and are not guaranteed. The portfolio is assumed to grow at 8% a year while contributions continue, and is then held flat from age 71 so that only dividend income is projected. Dividends are assumed at 6% a year on the invested balance, paid out monthly; the actual dividend-paying funds will fluctuate in value depending on the fund type held. Cash flow assumes household expenses of $6,000 a month, held constant and not adjusted for inflation.</p>
+        <p style="font-size:12.5px;line-height:1.7;color:#5a6068;">All tables and charts are drawn from the model's year-by-year output for ages 61 to 85 (financial years 2026 to 2050). Scenario 2's figures come from the five-year funding variant of the same model. Display figures are rounded to the dollar; contractual figures are not.<br><br><span style="color:#b4443a;">This document is for discussion purposes only and does not constitute financial advice. Past performance and projected returns are not indicative of future results.</span></p>
+      </div>
+    </div>
+  </div>
+
+</div>
+</div>
+<script>
+(() => {
+  'use strict';
+
+  /* Document options — these mirror the props panel the design exposed.
+     activeView is the view the document opens on; the other two are
+     presentation switches used by the charts and the outcome bands. */
+  const props = {
+    activeView: 'staggered',      // 'staggered' | 'both5' | 'comparison'
+    showTargetBand: true,         // shade the $72,000-$84,000 target zone
+    invertOutcomeBand: true       // dark outcome band instead of light
+  };
+
+  const state = { view: props.activeView, metric: 'income' };
+
+  /* ------------------------------------------------------------------
+     Model output, ages 61 to 85 (financial years 2026 to 2050).
+     Suffix 1 = Scenario 1 (staggered), 2 = Scenario 2 (both five-year).
+     ------------------------------------------------------------------ */
+  const AGES = [61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85];
+
+  const CASH1 = [104300, 164980, 226419, 288621, 369591, 345804, 321982, 314798, 307610, 300418, 314559, 328702, 342851, 357007, 371171, 385341, 399519, 413704, 427896, 442095, 456301, 470514, 484734, 498961, 513196];
+  const INV1 = [75732, 135908, 198371, 263208, 330509, 355527, 381495, 397904, 414937, 433083, 433083, 433083, 433083, 433083, 433083, 433083, 433083, 433083, 433083, 433083, 433083, 433083, 433083, 433083, 433083];
+  const INC1 = [17500, 42080, 42110, 42141, 60172, 60212, 60179, 76815, 76812, 76808, 86141, 86142, 86149, 86156, 86163, 86171, 86178, 86185, 86192, 86199, 86206, 86213, 86220, 86227, 86234];
+
+  const CASH2 = [99500, 155380, 212016, 269414, 345577, 333780, 321946, 326756, 331568, 336382, 348980, 361585, 374196, 386813, 399436, 412066, 424702, 437344, 449993, 462648, 475309, 487977, 500651, 513331, 526018];
+  const INV2 = [82583, 129640, 218445, 290273, 342902, 352690, 393089, 397483, 402044, 407167, 407167, 407167, 407167, 407167, 407167, 407167, 407167, 407167, 407167, 407167, 407167, 407167, 407167, 407167, 407167];
+  const INC2 = [17500, 42080, 42108, 42136, 60165, 60203, 60167, 76809, 76812, 76814, 84598, 84605, 84611, 84617, 84623, 84630, 84636, 84642, 84649, 84655, 84661, 84668, 84674, 84680, 84687];
+
+  const INCMAX = 100000;
+  const BALMAX = 600000;
+
+  const EMERALD = '#0f6e52';
+  const NEGATIVE = '#b4443a';
+
+  const money = (n) => '$' + Math.round(n).toLocaleString('en-US');
+
+  /* Charts share one 1000 x 300 viewBox: x spreads the 25 ages edge to
+     edge, y maps a value onto the 260px band above the baseline at 270. */
+  const x = (i) => (i / 24) * 1000;
+  const y = (v, max) => 270 - (v / max) * 260;
+
+  const poly = (arr, max) =>
+    arr.map((v, i) => x(i).toFixed(1) + ',' + y(v, max).toFixed(1)).join(' ');
+
+  /* Value callouts sit in an overlay above the SVG, so they are placed in
+     percentages of the container rather than viewBox units. */
+  function labels(arr, max, indices, color, align, dy) {
+    return indices.map((i) => {
+      const left = (i / 24) * 100;
+      const top = (y(arr[i], max) / 300) * 100 - 6 + (dy || 0);
+      const shift = i === 0 ? '0' : i === 24 ? '-100%' : '-50%';
+      return {
+        text: money(arr[i]),
+        style: 'position:absolute;left:' + left.toFixed(2) + '%;top:' + top.toFixed(2) +
+          '%;transform:translateX(' + shift + ');font-size:12.5px;white-space:nowrap;color:' + color +
+          (align ? ';' + align : ';')
+      };
+    });
+  }
+
+  /* End-of-series labels for the balance charts: whichever line finishes
+     higher takes the upper slot so the two never collide. */
+  function pairLabels(cash, inv, max) {
+    const cashOnTop = cash[24] >= inv[24];
+    return labels(cash, max, [24], '#14161a', null, cashOnTop ? -3 : 11)
+      .concat(labels(inv, max, [24], EMERALD, null, cashOnTop ? 11 : -3));
+  }
+
+  function detailRows(cash, inv, inc) {
+    return AGES.map((age, i) => ({
+      age: String(age),
+      year: String(2026 + i),
+      cash: money(cash[i]),
+      inv: money(inv[i]),
+      yearly: money(inc[i]),
+      monthly: money(inc[i] / 12),
+      // Age 65 is the CPF LIFE milestone and is picked out in emerald.
+      ageStyle: age === 65
+        ? 'text-align:left;font-size:14.5px;padding:12px 0;border-bottom:1px solid rgba(20,22,26,.1);color:' + EMERALD + ';font-weight:600;'
+        : 'text-align:left;font-size:14.5px;padding:12px 0;border-bottom:1px solid rgba(20,22,26,.1);color:#5a6068;'
+    }));
+  }
+
+  /* Comparison table rows: Scenario 1 less Scenario 2, year by year. */
+  function metricRows(a1, a2) {
+    return AGES.map((age, i) => {
+      const d = a1[i] - a2[i];
+      return {
+        label: String(age),
+        s1: money(a1[i]),
+        s2: money(a2[i]),
+        delta: (d >= 0 ? '+' : '−') + money(Math.abs(d)),
+        color: d >= 0 ? EMERALD : NEGATIVE
+      };
+    });
+  }
+
+  function pill(active) {
+    const base = "font-family:'Instrument Sans',sans-serif;font-size:13.5px;padding:8px 18px;border:0;border-radius:999px;cursor:pointer;transition:all .18s ease;white-space:nowrap;";
+    return active
+      ? base + 'background:#14161a;color:#faf9f6;font-weight:600;'
+      : base + 'background:transparent;color:#5a6068;font-weight:500;';
+  }
+
+  function tabStyle(active) {
+    const base = "font-family:'Instrument Sans',sans-serif;font-size:13.5px;font-weight:600;letter-spacing:.11em;text-transform:uppercase;padding:0 22px 12px 0;margin-right:14px;background:transparent;border:0;border-bottom:2px solid transparent;margin-bottom:-1px;cursor:pointer;transition:all .18s ease;";
+    return active ? base + 'color:' + EMERALD + ';border-bottom-color:' + EMERALD + ';' : base + 'color:#9aa0a6;';
+  }
+
+  const captions = {
+    income: 'Both scenarios enter the $72,000 – $84,000 target band at age 68. Scenario 1 steps up to $86,141 from age 71 while Scenario 2 plateaus at $84,598, leaving a gap of roughly $1,543 a year for the rest of the projection.',
+    investments: "Scenario 2 holds the larger invested balance until age 67, when Scenario 1's continuing contributions overtake it. Both portfolios are modelled at 8% a year growth while contributions continue, then held flat from age 71.",
+    cash: 'Scenario 2 rebuilds liquidity faster once its funding stops, and stays ahead of Scenario 1 in cash from age 68 onward. Balances shown are net of the contributions made in each year.'
+  };
+
+  /* The ten-year contribution schedule: you fund years 1-5, your wife all ten. */
+  function buildSchedule() {
+    const rows = [];
+    for (let i = 1; i <= 10; i++) {
+      const funding = i <= 5;
+      rows.push({
+        year: i,
+        you: 61 + i,
+        her: 54 + i,
+        yourAmt: funding ? '$43,200' : '—',
+        herAmt: '$12,000',
+        total: funding ? '$55,200' : '$12,000',
+        status: funding ? 'Both tracks funding' : 'Your capital compounds untouched'
+      });
+    }
+    return rows;
+  }
+
+  const schedule = buildSchedule();
+
+  /* Everything the markup binds to, recomputed for the current state. */
+  function vals() {
+    const v = state.view;
+    const inverted = props.invertOutcomeBand;
+    const rowsByMetric = {
+      income: metricRows(INC1, INC2),
+      investments: metricRows(INV1, INV2),
+      cash: metricRows(CASH1, CASH2)
+    };
+
+    return {
+      incPath1: poly(INC1, INCMAX),
+      incPath2: poly(INC2, INCMAX),
+      cashPath1: poly(CASH1, BALMAX),
+      invPath1: poly(INV1, BALMAX),
+      cashPath2: poly(CASH2, BALMAX),
+      invPath2: poly(INV2, BALMAX),
+      incLabels1: labels(INC1, INCMAX, [4, 7, 24], EMERALD),
+      incLabels2: labels(INC2, INCMAX, [4, 7, 24], EMERALD),
+      balLabels1: pairLabels(CASH1, INV1, BALMAX),
+      balLabels2: pairLabels(CASH2, INV2, BALMAX),
+      detail1: detailRows(CASH1, INV1, INC1),
+      detail2: detailRows(CASH2, INV2, INC2),
+      schedule,
+      cmpRows: rowsByMetric[state.metric],
+      cmpCaption: captions[state.metric],
+      tabIncome: tabStyle(state.metric === 'income'),
+      tabInvest: tabStyle(state.metric === 'investments'),
+      tabCash: tabStyle(state.metric === 'cash'),
+      pill1: pill(v === 'staggered'),
+      pill2: pill(v === 'both5'),
+      pill3: pill(v === 'comparison'),
+      showBand: props.showTargetBand,
+      outcomeBand: inverted
+        ? 'background:#14161a;color:#faf9f6;padding:56px 40px;'
+        : 'background:#f6f5f2;color:#14161a;padding:56px 40px;border-top:2px solid #14161a;',
+      outcomeEyebrow: 'font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;margin-bottom:18px;color:' + (inverted ? '#7fd1b4' : EMERALD) + ';',
+      outcomeSub: 'font-size:14.5px;line-height:1.65;margin-top:14px;max-width:56ch;color:' + (inverted ? 'rgba(250,249,246,.6)' : '#5a6068') + ';',
+      outcomeKey: 'color:' + (inverted ? 'rgba(250,249,246,.6)' : '#5a6068') + ';'
+    };
+  }
+
+  /* ------------------------------------------------------------------
+     Binding layer. The markup carries the hooks:
+       data-view    show this section only for that view
+       data-if      show when the named value is truthy
+       data-style   replace the style attribute with the named value
+       data-points  set an SVG polyline's points
+       data-text    set text content
+       data-on      click handler
+       <template data-for data-as>  repeat for each item in a list
+     ------------------------------------------------------------------ */
+  const root = document.getElementById('app');
+
+  const repeats = Array.from(root.querySelectorAll('template[data-for]')).map((tpl) => ({
+    tpl,
+    list: tpl.dataset.for,
+    as: tpl.dataset.as,
+    html: tpl.innerHTML,
+    rendered: []
+  }));
+
+  const ESCAPES = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' };
+  const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ESCAPES[c]);
+
+  const fill = (html, as, item) =>
+    html.replace(/\{\{\s*(\w+)\.(\w+)\s*\}\}/g, (m, obj, key) =>
+      obj === as ? esc(item[key]) : m);
+
+  function render() {
+    const v = vals();
+
+    root.querySelectorAll('[data-view]').forEach((el) => {
+      el.hidden = el.dataset.view !== state.view;
+    });
+    root.querySelectorAll('[data-if]').forEach((el) => {
+      el.style.display = v[el.dataset.if] ? '' : 'none';
+    });
+    root.querySelectorAll('[data-style]').forEach((el) => {
+      el.setAttribute('style', v[el.dataset.style]);
+    });
+    root.querySelectorAll('[data-points]').forEach((el) => {
+      el.setAttribute('points', v[el.dataset.points]);
+    });
+    root.querySelectorAll('[data-text]').forEach((el) => {
+      el.textContent = v[el.dataset.text];
+    });
+
+    for (const r of repeats) {
+      r.rendered.forEach((n) => n.remove());
+      const holder = document.createElement('template');
+      holder.innerHTML = (v[r.list] || []).map((item) => fill(r.html, r.as, item)).join('');
+      r.rendered = Array.from(holder.content.children);
+      r.tpl.after(...r.rendered);
+    }
+  }
+
+  const setView = (view) => () => { state.view = view; render(); };
+  const setMetric = (metric) => () => { state.metric = metric; render(); };
+
+  const handlers = {
+    goStaggered: setView('staggered'),
+    goBoth5: setView('both5'),
+    goCompare: setView('comparison'),
+    goIncome: setMetric('income'),
+    goInvest: setMetric('investments'),
+    goCash: setMetric('cash')
+  };
+
+  root.querySelectorAll('[data-on]').forEach((el) => {
+    el.addEventListener('click', handlers[el.dataset.on]);
+  });
+
+  render();
+})();
+</script>
+</body>
+</html>
